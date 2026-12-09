@@ -1,131 +1,324 @@
 /* latin-ext */
 @font-face {
-    font-family: 'Lato';
-    font-style: italic;
-    font-weight: 400;
-    src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAUi-qNiXg7eU0.woff2) format('woff2');
-    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  font-family: 'Lato';
+  font-display: swap;
+  font-style: italic;
+  font-weight: 400;
+  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAUi-qNiXg7eU0.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-display: swap;
+  font-style: italic;
+  font-weight: 400;
+  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --ink: #151b23;
+  --text: #303842;
+  --secondary: #4b5b6b;
+  --link: #1163b6;
+  --rule: #dfe5eb;
+  --gutter: clamp(20px, 4vw, 36px);
+  font-family: Lato, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--text);
+  background: white;
+  -webkit-text-size-adjust: 100%;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: min(840px, 100% - 2 * var(--gutter));
+  margin: 0 auto;
+  line-height: 1.53;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3, strong { color: var(--ink); }
+h1, h2 { line-height: 1.16; letter-spacing: -.025em; }
+h1 { font-size: 2.3rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.09rem; line-height: 1.32; letter-spacing: -.01em; }
+
+a {
+  color: var(--link);
+  text-decoration: none;
+  text-underline-offset: .16em;
+}
+
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+[id] { scroll-margin-top: 20px; }
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* The introduction and portrait share the first row at every width. */
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28.5%;
+  grid-template-areas:
+    "intro photo"
+    "bio photo"
+    "contact photo";
+  column-gap: clamp(28px, 5vw, 52px);
+  padding: 46px 0 32px;
+}
+
+.intro { grid-area: intro; }
+.intro p {
+  font-size: 1.125rem;
+  line-height: 1.45;
+  margin-top: 9px;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.portrait {
+  grid-area: photo;
+  align-self: center;
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+  aspect-ratio: 1;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+  transform: scale(2.5);
+  transform-origin: 44% center;
+}
+
+.bio { grid-area: bio; margin-top: 15px; }
+.bio p + p { margin-top: 9px; }
+.bio p, .authors, h3 { text-wrap: pretty; }
+.contact {
+  grid-area: contact;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 25px;
+  margin-top: 10px;
+}
+
+.contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: .965rem;
+  font-weight: 700;
+  min-height: 42px;
+}
+
+/* Research papers */
+#publications { margin-bottom: 17px; }
+
+.paper {
+  display: grid;
+  grid-template-columns: 22% minmax(0, 1fr);
+  grid-template-areas:
+    "figure title"
+    "figure authors"
+    "figure venue"
+    "figure resources";
+  column-gap: clamp(20px, 3vw, 30px);
+  padding: 23px 0 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.figure {
+  grid-area: figure;
+  align-self: center;
+  min-width: 0;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.figure picture { display: block; }
+.figure img, .figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 126px;
+  object-fit: contain;
+}
+
+.paper h3 { grid-area: title; }
+.paper h3 a { color: inherit; }
+.paper h3 a:hover { color: var(--link); }
+.authors {
+  grid-area: authors;
+  font-size: .94rem;
+  color: var(--secondary);
+  line-height: 1.5;
+  margin-top: 5px;
+}
+
+.authors a { color: #405e7c; }
+.authors a:hover { color: var(--link); }
+@media (min-width: 18em) {
+  .bio a, .authors a, .authors strong { white-space: nowrap; }
+}
+.venue {
+  grid-area: venue;
+  color: var(--secondary);
+  font-style: italic;
+  font-size: .925rem;
+  margin-top: 2px;
+}
+
+.resources {
+  grid-area: resources;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 19px;
+  margin: 2px 0 0 -4px;
+}
+
+.resources a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  min-width: 44px;
+  padding-inline: 4px;
+  font-size: .93rem;
+  font-weight: 700;
+}
+
+#dissertation { margin: 32px 0 17px; }
+footer {
+  border-top: 1px solid var(--rule);
+  padding: 17px 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  font-size: .87rem;
+}
+
+footer a { padding-block: 10px; }
+footer a:last-child { color: var(--secondary); }
+
+/* On a phone, let the biography and the author lists use the full line. */
+@media (max-width: 740px) {
+  .profile {
+    grid-template-columns: minmax(0, 1fr) clamp(100px, 27vw, 146px);
+    grid-template-areas:
+      "intro photo"
+      "bio bio"
+      "contact contact";
+    column-gap: 20px;
+    padding: 29px 0 25px;
   }
-  /* latin */
-  @font-face {
-    font-family: 'Lato';
-    font-style: italic;
-    font-weight: 400;
-    src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+
+  .intro { align-self: center; }
+  .intro p { font-size: 1.065rem; }
+  .bio { margin-top: 20px; }
+  .contact { margin-top: 8px; }
+  .contact a, .resources a { min-height: 44px; }
+  .paper { grid-template-columns: 26% minmax(0, 1fr); }
+  .resources { column-gap: 12px; }
+}
+
+@media (max-width: 580px) {
+  .profile { padding-top: 24px; column-gap: 15px; }
+  .intro p { font-size: 1rem; line-height: 1.4; margin-top: 6px; }
+  h1 { font-size: clamp(1.65rem, 7.8vw, 2rem); }
+  h2 { font-size: clamp(1.25rem, 5.75vw, 1.48rem); }
+  h3 { font-size: 1.075rem; }
+  .portrait { border-radius: 8px; }
+  #publications { margin-bottom: 14px; }
+  .paper {
+    grid-template-columns: minmax(0, 1fr) 30%;
+    grid-template-areas:
+      "title figure"
+      "venue figure"
+      "authors authors"
+      "resources resources";
+    column-gap: 14px;
+    padding: 19px 0 9px;
   }
-  /* latin-ext */
-  @font-face {
-    font-family: 'Lato';
-    font-style: italic;
-    font-weight: 700;
-    src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_FQftx9897sxZ.woff2) format('woff2');
-    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-  }
-  /* latin */
-  @font-face {
-    font-family: 'Lato';
-    font-style: italic;
-    font-weight: 700;
-    src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_Gwftx9897g.woff2) format('woff2');
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-  }
-  /* latin-ext */
-  @font-face {
-    font-family: 'Lato';
-    font-style: normal;
-    font-weight: 400;
-    src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');
-    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-  }
-  /* latin */
-  @font-face {
-    font-family: 'Lato';
-    font-style: normal;
-    font-weight: 400;
-    src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-  }
-  /* latin-ext */
-  @font-face {
-    font-family: 'Lato';
-    font-style: normal;
-    font-weight: 700;
-    src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2');
-    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-  }
-  /* latin */
-  @font-face {
-    font-family: 'Lato';
-    font-style: normal;
-    font-weight: 700;
-    src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-  }
-  
-  a {
-    color: #1772d0;
-    text-decoration: none;
-  }
-  
-  a:focus,
-  a:hover {
-    color: #f09228;
-    text-decoration: none;
-  }
-  
-  body,
-  td,
-  th,
-  tr,
-  p,
-  a {
-    font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 14px
-  }
-  
-  strong {
-    font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 14px;
-  }
-  
-  heading {
-    font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 22px;
-  }
-  
-  papertitle {
-    font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 14px;
-    font-weight: 700
-  }
-  
-  name {
-    font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 32px;
-  }
-  
-  .one {
-    width: 160px;
-    height: 160px;
-    position: relative;
-  }
-  
-  .two {
-    width: 160px;
-    height: 160px;
-    position: absolute;
-    transition: opacity .2s ease-in-out;
-    -moz-transition: opacity .2s ease-in-out;
-    -webkit-transition: opacity .2s ease-in-out;
-  }
-  
-  .fade {
-    transition: opacity .2s ease-in-out;
-    -moz-transition: opacity .2s ease-in-out;
-    -webkit-transition: opacity .2s ease-in-out;
-  }
-  
-  span.highlight {
-    background-color: #ffffd0;
-  }
+
+  .figure { margin: 0; }
+  .figure img, .figure video { max-height: 82px; }
+  .venue { font-size: .905rem; margin-top: 4px; }
+  .authors { margin-top: 8px; line-height: 1.48; }
+  .resources { margin-top: 1px; }
+  .resources a { font-size: .95rem; }
+  #dissertation { margin-top: 24px; }
+}
+
+@media (max-width: 365px) {
+  :root { --gutter: 16px; }
+  h1 { font-size: 1.58rem; }
+  h2 { font-size: 1.185rem; }
+  .profile { grid-template-columns: minmax(0, 1fr) 28%; column-gap: 12px; }
+  .resources { column-gap: 6px; }
+  footer { font-size: .8rem; }
+}
+
+@media (any-pointer: coarse) {
+  .resources a, .contact a { min-height: 44px; }
+}
+
+@media print {
+  footer a:first-child { display: none; }
+  .paper { break-inside: avoid; }
+}

@@ -1,702 +1,537 @@
-
-<!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Taesung Park">
   <title>Taesung Park</title>
   <link rel="icon" type="image/x-icon" href="images/favicon.ico">
-
-  <meta name="author" content="Taesung Park">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="stylesheet" href="stylesheet.css">
 </head>
+<body id="top">
+  <header class="profile">
+    <div class="intro">
+      <h1>Taesung Park</h1>
+      <p>I co-lead GPT Image model development at OpenAI.</p>
+    </div>
+    <a class="portrait" href="images/profile.webp" aria-label="View full portrait of Taesung Park">
+      <img src="images/profile.webp" alt="Taesung Park" width="1152" height="1536" fetchpriority="high">
+    </a>
+    <div class="bio">
+      <p>Previously, I was a co-founder at <a href="https://app.reve.com/">Reve</a>, focusing on controllable image generation models. Before that, I was a Research Scientist at Adobe Research, also focusing on image editing using generative models.</p>
+      <p>I received Ph.D. in Computer Science at UC Berkeley, advised by <a href="https://people.eecs.berkeley.edu/~efros/">Prof. Alexei Efros</a>. I received B.S. in Mathematics and M.S. in Computer Science, both at Stanford University. During my Master’s program, I was advised by <a href="http://vladlen.info/">Vladlen Koltun</a> and <a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a>.</p>
+    </div>
+    <nav class="contact" aria-label="Contact and profile">
+      <a href="mailto:taesung89@gmail.com">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.75" width="19" height="14.5" rx="2.1"/><path d="m3.5 6.2 8.5 6.4 8.5-6.4"/></svg>
+        Email
+      </a>
+      <a href="https://scholar.google.com/citations?user=hHkuxSUAAAAJ&amp;hl=en">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m1.5 9 10.5-5 10.5 5L12 14zM5.5 11v5.5q6.5 5 13 0V11M22.5 9v6"/></svg>
+        Google Scholar
+      </a>
+    </nav>
+  </header>
 
-<body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <p style="text-align:center">
-                <name>Taesung Park</name>
-              </p>
-              <p>I co-lead GPT Image model development at OpenAI.</p>
-              <p>Previously, I was a co-founder at <a href="https://app.reve.com/">Reve</a>, focusing on controllable image generation models. Before that, I was a Research Scientist at Adobe Research, also focusing on image editing using generative models. I received Ph.D. in Computer Science at UC Berkeley, advised by <a href="https://people.eecs.berkeley.edu/~efros/">Prof. Alexei Efros</a>. I received B.S. in Mathematics and M.S. in Computer Science, both at Stanford University. During my Master’s program, I was advised by <a href="http://vladlen.info/">Vladlen Koltun</a> and <a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a>.</p>
-              <p style="text-align:center">
-                <a href="mailto:taesung89@gmail.com">Email</a> &nbsp/&nbsp
-                <a href="https://scholar.google.com/citations?user=hHkuxSUAAAAJ&hl=en">Google Scholar</a>
-              </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="images/profile.webp" style="display:block;overflow:hidden">
-                <img src="images/profile.webp" alt="Taesung Park" class="hoverZoomLink"
-                     style="display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 22%;transform:scale(2.5);transform-origin:44% center">
-              </a>
-            </td>
-          </tr>
-        </tbody></table>
+  <main>
+    <section aria-labelledby="publications">
+      <h2 id="publications">Research Papers</h2>
+      <div id="papers">
+        <article class="paper" id="correction-training">
+          <a class="figure" href="https://correction-training.github.io/" aria-label="Project for Correction Training for Diffusion Models">
+            <img src="images/correction-training.webp" alt="Class-conditional and unconditional samples generated with correction training" width="480" height="187" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2610.14136">Correction Training for Diffusion Models</a></h3>
+          <p class="authors">
+            <a href="https://correction-training.github.io/donghoon/">Donghoon Ahn</a>,
+            <a href="https://raywang4.github.io/">Runqian Wang</a>,
+            <a href="https://people.eecs.berkeley.edu/~efros/">Alexei A. Efros</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://yashbelhe.github.io/">Yash Belhe</a>
+          </p>
+          <p class="venue">Preprint, 2026</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2610.14136">arXiv</a>
+            <a href="https://correction-training.github.io/">Project</a>
+            <a href="https://github.com/sunovivid/correction-training">Code</a>
+          </div>
+        </article>
 
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:0px;width:100%;vertical-align:middle">
-              <heading id="publications">Selected Publications</heading>
-              <p>
-                I am mainly interested in image editing and image synthesis using machine learning.
-              </p>
-            </td>
-          </tr>
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <article class="paper" id="promptrl">
+          <a class="figure" href="https://g-u-n.github.io/projects/promptrl/" aria-label="Project for PromptRL: Prompt Matters in RL for Flow-Based Image Generation">
+            <img src="images/promptrl.webp" alt="Text-to-image results with PromptRL and baseline methods" width="462" height="400" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2602.01382">PromptRL: Prompt Matters in RL for Flow-Based Image Generation</a></h3>
+          <p class="authors">
+            <a href="https://g-u-n.github.io/">Fu-Yun Wang</a>,
+            <a href="https://sites.google.com/view/hanzhang">Han Zhang</a>,
+            <a href="https://mgharbi.com/">Michaël Gharbi</a>,
+            <a href="https://www.ee.cuhk.edu.hk/~hsli/">Hongsheng Li</a>,
+            <strong>Taesung Park</strong>
+          </p>
+          <p class="venue">ICML, 2026</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2602.01382">arXiv</a>
+            <a href="https://g-u-n.github.io/projects/promptrl/">Project</a>
+            <a href="https://github.com/G-U-N/UniRL">Code</a>
+            <a href="https://proceedings.mlr.press/v306/wang26kl.html">Proceedings</a>
+          </div>
+        </article>
 
-              <tr id="correction-training">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://correction-training.github.io/"><img src="images/correction-training.webp" alt="Class-conditional and unconditional samples generated with correction training" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Correction Training for Diffusion Models</papertitle>
-                  <br>
-                  <a href="https://correction-training.github.io/donghoon/">Donghoon Ahn</a>,
-                  <a href="https://raywang4.github.io/">Runqian Wang</a>,
-                  <a href="https://people.eecs.berkeley.edu/~efros/">Alexei A. Efros</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://yashbelhe.github.io/">Yash Belhe</a>
-                  <br>
-                  <em>Preprint, 2026</em> <br>
-                  <a href="https://arxiv.org/abs/2610.14136">arXiv</a> /
-                  <a href="https://correction-training.github.io/">Project</a> /
-                  <a href="https://github.com/sunovivid/correction-training">Code</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="rich-text-ijcv">
+          <a class="figure" href="https://rich-text-to-image.github.io/" aria-label="Project for Expressive Image Generation and Editing with Rich Text">
+            <img src="images/rich-text-ijcv.webp" alt="Image pairs showing the effect of rich text on color, style, and composition" width="480" height="213" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://rich-text-to-image.github.io/assets/rich_text_to_image_generation_ijcv.pdf">Expressive Image Generation and Editing with Rich Text</a></h3>
+          <p class="authors">
+            <a href="https://songweige.github.io/">Songwei Ge</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
+            <a href="https://jbhuang0604.github.io/">Jia-Bin Huang</a>
+          </p>
+          <p class="venue">IJCV, 2025</p>
+          <div class="resources">
+            <a href="https://rich-text-to-image.github.io/assets/rich_text_to_image_generation_ijcv.pdf">Paper</a>
+            <a href="https://rich-text-to-image.github.io/">Project</a>
+            <a href="https://github.com/SongweiGe/rich-text-to-image">Code</a>
+            <a href="#rich-text-iccv">ICCV version</a>
+          </div>
+        </article>
 
-              <tr id="promptrl">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://g-u-n.github.io/projects/promptrl/"><img src="images/promptrl.webp" alt="Text-to-image results with PromptRL and baseline methods" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>PromptRL: Prompt Matters in RL for Flow-Based Image Generation</papertitle>
-                  <br>
-                  <a href="https://g-u-n.github.io/">Fu-Yun Wang</a>,
-                  <a href="https://sites.google.com/view/hanzhang">Han Zhang</a>,
-                  <a href="https://mgharbi.com/">Michaël Gharbi</a>,
-                  <a href="https://www.ee.cuhk.edu.hk/~hsli/">Hongsheng Li</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>
-                  <br>
-                  <em>ICML, 2026</em> <br>
-                  <a href="https://arxiv.org/abs/2602.01382">arXiv</a> /
-                  <a href="https://g-u-n.github.io/projects/promptrl/">Project</a> /
-                  <a href="https://github.com/G-U-N/UniRL">Code</a> /
-                  <a href="https://proceedings.mlr.press/v306/wang26kl.html">Proceedings</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="videogigagan">
+          <a class="figure" href="https://videogigagan.github.io/" aria-label="Project for VideoGigaGAN: Towards Detail-rich Video Super-Resolution">
+            <img src="images/videogigagan.webp" alt="VideoGigaGAN super-resolution examples" width="525" height="236" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2404.12388">VideoGigaGAN: Towards Detail-rich Video Super-Resolution</a></h3>
+          <p class="authors">
+            <a href="https://twizwei.github.io/">Yiran Xu</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://yzhou359.github.io/">Yang Zhou</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://pages.cs.wisc.edu/~fliu/">Feng Liu</a>,
+            <a href="https://jbhuang0604.github.io/">Jia-Bin Huang</a>,
+            <a href="https://difanliu.github.io/">Difan Liu</a>
+          </p>
+          <p class="venue">CVPR, 2025</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2404.12388">arXiv</a>
+            <a href="https://videogigagan.github.io/">Project</a>
+          </div>
+        </article>
 
-              <tr id="rich-text-ijcv">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://rich-text-to-image.github.io/"><img src="images/rich-text-ijcv.webp" alt="Image pairs showing the effect of rich text on color, style, and composition" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Expressive Image Generation and Editing with Rich Text</papertitle>
-                  <br>
-                  <a href="https://songweige.github.io/">Songwei Ge</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
-                  <a href="https://jbhuang0604.github.io/">Jia-Bin Huang</a>
-                  <br>
-                  <em>IJCV, 2025</em> <br>
-                  <a href="https://rich-text-to-image.github.io/assets/rich_text_to_image_generation_ijcv.pdf">Paper</a> /
-                  <a href="https://rich-text-to-image.github.io/">Project</a> /
-                  <a href="https://github.com/SongweiGe/rich-text-to-image">Code</a> /
-                  <a href="#rich-text-iccv">ICCV version</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="dmd2">
+          <a class="figure" href="https://tianweiy.github.io/dmd2/" aria-label="Project for Improved Distribution Matching Distillation for Fast Image Synthesis">
+            <img src="images/dmd2.webp" alt="A watermelon-shaped chair generated with DMD2" width="400" height="400" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2405.14867">Improved Distribution Matching Distillation for Fast Image Synthesis</a></h3>
+          <p class="authors">
+            <a href="https://tianweiy.github.io/">Tianwei Yin</a>,
+            <a href="https://mgharbi.com/">Michaël Gharbi</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://people.csail.mit.edu/fredo/">Frédo Durand</a>,
+            <a href="https://billf.mit.edu/">William T. Freeman</a>
+          </p>
+          <p class="venue">NeurIPS, 2024 (Oral)</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2405.14867">arXiv</a>
+            <a href="https://tianweiy.github.io/dmd2/">Project</a>
+            <a href="https://github.com/tianweiy/DMD2">Code</a>
+          </div>
+        </article>
 
-              <tr id="videogigagan">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://videogigagan.github.io/"><img src="images/videogigagan.webp" alt="VideoGigaGAN super-resolution examples" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>VideoGigaGAN: Towards Detail-rich Video Super-Resolution</papertitle>
-                  <br>
-                  <a href="https://twizwei.github.io/">Yiran Xu</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://yzhou359.github.io/">Yang Zhou</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://pages.cs.wisc.edu/~fliu/">Feng Liu</a>,
-                  <a href="https://jbhuang0604.github.io/">Jia-Bin Huang</a>,
-                  <a href="https://difanliu.github.io/">Difan Liu</a>
-                  <br>
-                  <em>CVPR, 2025</em> <br>
-                  <a href="https://arxiv.org/abs/2404.12388">arXiv</a> /
-                  <a href="https://videogigagan.github.io/">Project</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="customdiffusion360">
+          <a class="figure" href="https://customdiffusion360.github.io/" aria-label="Project for Customizing Text-to-Image Diffusion with Object Viewpoint Control">
+            <img src="images/customdiffusion360.webp" alt="Customized cars shown from different viewpoints" width="480" height="218" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2404.12333">Customizing Text-to-Image Diffusion with Object Viewpoint Control</a></h3>
+          <p class="authors">
+            <a href="https://nupurkmr9.github.io/">Nupur Kumari*</a>,
+            <a href="https://graceduansu.github.io/">Grace Su*</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>
+          </p>
+          <p class="venue">SIGGRAPH Asia, 2024</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2404.12333">arXiv</a>
+            <a href="https://customdiffusion360.github.io/">Project</a>
+            <a href="https://github.com/customdiffusion360/custom-diffusion360">Code</a>
+          </div>
+        </article>
 
-              <tr id="dmd2">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://tianweiy.github.io/dmd2/"><img src="images/dmd2.webp" alt="A watermelon-shaped chair generated with DMD2" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Improved Distribution Matching Distillation for Fast Image Synthesis</papertitle>
-                  <br>
-                  <a href="https://tianweiy.github.io/">Tianwei Yin</a>,
-                  <a href="https://mgharbi.com/">Michaël Gharbi</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://people.csail.mit.edu/fredo/">Frédo Durand</a>,
-                  <a href="https://billf.mit.edu/">William T. Freeman</a>
-                  <br>
-                  <em>NeurIPS, 2024 (Oral)</em> <br>
-                  <a href="https://arxiv.org/abs/2405.14867">arXiv</a> /
-                  <a href="https://tianweiy.github.io/dmd2/">Project</a> /
-                  <a href="https://github.com/tianweiy/DMD2">Code</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="diffusion2gan">
+          <a class="figure" href="https://mingukkang.github.io/Diffusion2GAN/" aria-label="Project for Distilling Diffusion Models into Conditional GANs">
+            <img src="images/diffusion2gan.webp" alt="Text-to-image samples generated by Diffusion2GAN" width="366" height="400" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2405.05967">Distilling Diffusion Models into Conditional GANs</a></h3>
+          <p class="authors">
+            <a href="https://mingukkang.github.io/">Minguk Kang</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://www.connellybarnes.com/work/">Connelly Barnes</a>,
+            <a href="https://research.adobe.com/person/sylvain-paris/">Sylvain Paris</a>,
+            <a href="https://suhakwak.github.io/">Suha Kwak</a>,
+            <a href="https://jaesik.info/">Jaesik Park</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
+            <strong>Taesung Park</strong>
+          </p>
+          <p class="venue">ECCV, 2024</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2405.05967">arXiv</a>
+            <a href="https://mingukkang.github.io/Diffusion2GAN/">Project</a>
+          </div>
+        </article>
 
-              <tr id="customdiffusion360">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://customdiffusion360.github.io/"><img src="images/customdiffusion360.webp" alt="Customized cars shown from different viewpoints" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Customizing Text-to-Image Diffusion with Object Viewpoint Control</papertitle>
-                  <br>
-                  <a href="https://nupurkmr9.github.io/">Nupur Kumari*</a>,
-                  <a href="https://graceduansu.github.io/">Grace Su*</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>
-                  <br>
-                  <em>SIGGRAPH Asia, 2024</em> <br>
-                  <a href="https://arxiv.org/abs/2404.12333">arXiv</a> /
-                  <a href="https://customdiffusion360.github.io/">Project</a> /
-                  <a href="https://github.com/customdiffusion360/custom-diffusion360">Code</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="editable-elements">
+          <a class="figure" href="https://jitengmu.github.io/Editable_Image_Elements/" aria-label="Project for Editable Image Elements for Controllable Synthesis">
+            <img src="images/editable-elements.webp" alt="Moving an image element while preserving the surrounding scene" width="400" height="280" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2404.16029">Editable Image Elements for Controllable Synthesis</a></h3>
+          <p class="authors">
+            <a href="https://jitengmu.github.io/">Jiteng Mu</a>,
+            <a href="https://mgharbi.com/">Michaël Gharbi</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://jacobsschool.ucsd.edu/faculty/profile?id=189">Nuno Vasconcelos</a>,
+            <a href="https://xiaolonw.github.io/">Xiaolong Wang</a>,
+            <strong>Taesung Park</strong>
+          </p>
+          <p class="venue">ECCV, 2024</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2404.16029">arXiv</a>
+            <a href="https://jitengmu.github.io/Editable_Image_Elements/">Project</a>
+          </div>
+        </article>
 
-              <tr id="diffusion2gan">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://mingukkang.github.io/Diffusion2GAN/"><img src="images/diffusion2gan.webp" alt="Text-to-image samples generated by Diffusion2GAN" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Distilling Diffusion Models into Conditional GANs</papertitle>
-                  <br>
-                  <a href="https://mingukkang.github.io/">Minguk Kang</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://www.connellybarnes.com/work/">Connelly Barnes</a>,
-                  <a href="https://research.adobe.com/person/sylvain-paris/">Sylvain Paris</a>,
-                  <a href="https://suhakwak.github.io/">Suha Kwak</a>,
-                  <a href="https://jaesik.info/">Jaesik Park</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>
-                  <br>
-                  <em>ECCV, 2024</em> <br>
-                  <a href="https://arxiv.org/abs/2405.05967">arXiv</a> /
-                  <a href="https://mingukkang.github.io/Diffusion2GAN/">Project</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="lazy-diffusion">
+          <a class="figure" href="https://lazydiffusion.github.io/" aria-label="Project for Lazy Diffusion Transformer for Interactive Image Editing">
+            <img src="images/lazy-diffusion.webp" alt="An outdoor scene edited one region at a time" width="480" height="131" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2404.12382">Lazy Diffusion Transformer for Interactive Image Editing</a></h3>
+          <p class="authors">
+            <a href="https://yotamnitzan.github.io/">Yotam Nitzan</a>,
+            <a href="https://scholar.google.com/citations?user=V8FwQGkAAAAJ&amp;hl=en">Zongze Wu</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://danielcohenor.com/">Daniel Cohen-Or</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://mgharbi.com/">Michaël Gharbi</a>
+          </p>
+          <p class="venue">ECCV, 2024</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2404.12382">arXiv</a>
+            <a href="https://lazydiffusion.github.io/">Project</a>
+          </div>
+        </article>
 
-              <tr id="editable-elements">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://jitengmu.github.io/Editable_Image_Elements/"><img src="images/editable-elements.webp" alt="Moving an image element while preserving the surrounding scene" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Editable Image Elements for Controllable Synthesis</papertitle>
-                  <br>
-                  <a href="https://jitengmu.github.io/">Jiteng Mu</a>,
-                  <a href="https://mgharbi.com/">Michaël Gharbi</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://jacobsschool.ucsd.edu/faculty/profile?id=189">Nuno Vasconcelos</a>,
-                  <a href="https://xiaolonw.github.io/">Xiaolong Wang</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>
-                  <br>
-                  <em>ECCV, 2024</em> <br>
-                  <a href="https://arxiv.org/abs/2404.16029">arXiv</a> /
-                  <a href="https://jitengmu.github.io/Editable_Image_Elements/">Project</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="dmd">
+          <a class="figure" href="https://tianweiy.github.io/dmd/" aria-label="Project for One-step Diffusion with Distribution Matching Distillation">
+            <img src="images/dmd.jpg" alt="" width="1180" height="694" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2311.18828">One-step Diffusion with Distribution Matching Distillation</a></h3>
+          <p class="authors">
+            <a href="https://tianweiy.github.io/">Tianwei Yin</a>,
+            <a href="http://mgharbi.com/">Michaël Gharbi</a>,
+            <a href="http://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="http://people.csail.mit.edu/fredo/">Frédo Durand</a>,
+            <a href="https://billf.mit.edu/">Bill Freeman</a>,
+            <strong>Taesung Park</strong>
+          </p>
+          <p class="venue">CVPR, 2024</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2311.18828">arXiv</a>
+            <a href="https://tianweiy.github.io/dmd/">Project</a>
+          </div>
+        </article>
 
-              <tr id="lazy-diffusion">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://lazydiffusion.github.io/"><img src="images/lazy-diffusion.webp" alt="An outdoor scene edited one region at a time" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Lazy Diffusion Transformer for Interactive Image Editing</papertitle>
-                  <br>
-                  <a href="https://yotamnitzan.github.io/">Yotam Nitzan</a>,
-                  <a href="https://scholar.google.com/citations?user=V8FwQGkAAAAJ&amp;hl=en">Zongze Wu</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://danielcohenor.com/">Daniel Cohen-Or</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://mgharbi.com/">Michaël Gharbi</a>
-                  <br>
-                  <em>ECCV, 2024</em> <br>
-                  <a href="https://arxiv.org/abs/2404.12382">arXiv</a> /
-                  <a href="https://lazydiffusion.github.io/">Project</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="heim">
+          <a class="figure" href="https://crfm.stanford.edu/heim/latest/" aria-label="Project for Holistic Evaluation of Text-To-Image Models">
+            <img src="images/heim.jpg" alt="" width="4439" height="1203" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2311.04287">Holistic Evaluation of Text-To-Image Models</a></h3>
+          <p class="authors">
+            <a href="https://scholar.google.com/citations?user=OYNdx48AAAAJ&amp;hl=en">Tony Lee*</a>,
+            <a href="https://cs.stanford.edu/~myasu/">Michihiro Yasunaga*</a>,
+            <a href="https://cs.stanford.edu/~chenlin/">Chenlin Meng*</a>, ... <strong>Taesung Park</strong>, ... <a href="https://cs.stanford.edu/~pliang/">Percy Liang</a>
+          </p>
+          <p class="venue">NeurIPS, 2023</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2311.04287">arXiv</a>
+            <a href="https://crfm.stanford.edu/heim/latest/">Project</a>
+          </div>
+        </article>
 
-              <!--  DMD  -->
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/dmd.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>One-step Diffusion with Distribution Matching Distillation</papertitle>
-                  <br>
-                  <a href="https://tianweiy.github.io/">Tianwei Yin</a>,
-                  <a href="http://mgharbi.com/">Michaël Gharbi</a>,
-                  <a href="http://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <br>
-                  <a href="http://people.csail.mit.edu/fredo/">Frédo Durand</a>,
-                  <a href="https://billf.mit.edu/">Bill Freeman</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>
-                  
-                  <br>
-                  <em> CVPR, 2024 </em> <br>
-                  <a href="https://arxiv.org/abs/2311.18828">arXiv</a>
-                  /
-                  <a href="https://tianweiy.github.io/dmd/">Project</a>
-                  <p></p>
-                </td>
-              </tr> 
+        <article class="paper" id="rich-text-iccv">
+          <a class="figure" href="https://rich-text-to-image.github.io/" aria-label="Project for Expressive Text-to-Image Generation with Rich Text">
+            <img src="images/richtext.jpg" alt="" width="776" height="510" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2304.06720">Expressive Text-to-Image Generation with Rich Text</a></h3>
+          <p class="authors">
+            <a href="https://songweige.github.io/">Songwei Ge</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
+            <a href="https://jbhuang0604.github.io/">Jia-Bin Huang</a>
+          </p>
+          <p class="venue">ICCV, 2023</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2304.06720">arXiv</a>
+            <a href="https://rich-text-to-image.github.io/">Project</a>
+            <a href="#rich-text-ijcv">IJCV version</a>
+          </div>
+        </article>
 
-              <tr id="img2img-turbo">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://arxiv.org/abs/2403.12036"><img src="images/cyclegan-turbo.gif" alt="A hand-drawn cat sketch translated into an image using pix2pix-Turbo" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>One-Step Image Translation with Text-to-Image Models</papertitle>
-                  <br>
-                  <a href="https://gauravparmar.com/">Gaurav Parmar</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://www.cs.cmu.edu/~srinivas/">Srinivasa Narasimhan</a>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>
-                  <br>
-                  <em>Preprint, 2024</em> <br>
-                  <a href="https://arxiv.org/abs/2403.12036">arXiv</a> /
-                  <a href="https://github.com/GaParmar/img2img-turbo">Code</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="gigagan">
+          <a class="figure" href="https://mingukkang.github.io/GigaGAN/" aria-label="Project for Scaling up GANs for Text-to-Image Synthesis">
+            <img src="images/gigagan.jpg" alt="" width="1200" height="663" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2303.05511">Scaling up GANs for Text-to-Image Synthesis</a></h3>
+          <p class="authors">
+            <a href="https://mingukkang.github.io/">Minguk Kang</a>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://jaesik.info/">Jaesik Park</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://research.adobe.com/person/sylvain-paris/">Sylvain Paris</a>,
+            <strong>Taesung Park</strong>
+          </p>
+          <p class="venue">CVPR, 2023 (Highlight)</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2303.05511">arXiv</a>
+            <a href="https://mingukkang.github.io/GigaGAN/">Project</a>
+          </div>
+        </article>
 
-              <tr id="jump-cut">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://jeanne-wang.github.io/jumpcutsmoothing/"><img src="images/jump-cut.webp" alt="Talking-head frames before and after smoothing a jump cut" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Jump Cut Smoothing for Talking Heads</papertitle>
-                  <br>
-                  <a href="https://jeanne-wang.github.io/">Xiaojuan Wang</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://yzhou359.github.io/">Yang Zhou</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>
-                  <br>
-                  <em>Preprint, 2024</em> <br>
-                  <a href="https://arxiv.org/abs/2401.04718">arXiv</a> /
-                  <a href="https://jeanne-wang.github.io/jumpcutsmoothing/">Project</a>
-                  <p></p>
-                </td>
-              </tr>
+        <article class="paper" id="domain-expansion">
+          <a class="figure" href="https://yotamnitzan.github.io/domain-expansion/" aria-label="Project for Domain Expansion of Image Generators">
+            <img src="images/domain_expansion.jpg" alt="" width="464" height="346" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/2301.05225">Domain Expansion of Image Generators</a></h3>
+          <p class="authors">
+            <a href="https://yotamnitzan.github.io/">Yotam Nitzan</a>,
+            <a href="http://mgharbi.com/">Michaël Gharbi</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
+            <a href="https://danielcohenor.com/">Daniel Cohen-Or</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>
+          </p>
+          <p class="venue">CVPR, 2023</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2301.05225">arXiv</a>
+            <a href="https://yotamnitzan.github.io/domain-expansion/">Project</a>
+          </div>
+        </article>
 
-              <!--  HEIM  -->
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/heim.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Holistic Evaluation of Text-To-Image Models</papertitle>
-                  <br>
-                  <a href="https://scholar.google.com/citations?user=OYNdx48AAAAJ&hl=en">Tony Lee*</a>,
-                  <a href="https://cs.stanford.edu/~myasu/">Michihiro Yasunaga*</a>,
-                  <a href="https://cs.stanford.edu/~chenlin/">Chenlin Meng*</a>,
-                  ...
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  ...
-                  <a href="https://cs.stanford.edu/~pliang/">Percy Liang</a>,
-                  
-                  <br>
-                  <em>NeurIPS, 2023</em> <br>
-                  <a href="https://arxiv.org/abs/2311.04287">arXiv</a>
-                  /
-                  <a href="https://crfm.stanford.edu/heim/latest/">Project</a>
-                  <p></p>
-                </td>
-              </tr> 
+        <article class="paper" id="blobgan">
+          <a class="figure" href="https://dave.ml/blobgan/" aria-label="Project for BlobGAN: Spatially Disentangled Scene Representations">
+            <video src="images/blobgan.mp4" width="256" height="256" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+          </a>
+          <h3><a href="https://arxiv.org/abs/2205.02837">BlobGAN: Spatially Disentangled Scene Representations</a></h3>
+          <p class="authors">
+            <a href="https://dave.ml">Dave Epstein</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>
+          </p>
+          <p class="venue">ECCV, 2022</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2205.02837">arXiv</a>
+            <a href="https://dave.ml/blobgan/">Project</a>
+            <a href="https://www.youtube.com/watch?v=KpUv82VsU5k">Talk</a>
+            <a href="https://dave.ml/blobgan/code">Code</a>
+            <a href="https://dave.ml/blobgan/demo">Demo</a>
+          </div>
+        </article>
 
-              <!--  Rich Text Edit -->
-              <tr id="rich-text-iccv">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/richtext.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Expressive Text-to-Image Generation with Rich Text</papertitle>
-                  <br>
-                  <a href="https://songweige.github.io/">Songwei Ge</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
-                  <a href="https://jbhuang0604.github.io/">Jia-Bin Huang</a>,
-                  
-                  <br>
-                  <em>ICCV, 2023</em> <br>
-                  <a href="https://arxiv.org/abs/2304.06720">arXiv</a>
-                  /
-                  <a href="https://rich-text-to-image.github.io/">Project</a> /
-                  <a href="#rich-text-ijcv">IJCV version</a>
-                  <p></p>
-                </td>
-              </tr> 
+        <article class="paper" id="asset">
+          <a class="figure" href="https://people.cs.umass.edu/~dliu/projects/ASSET/" aria-label="Project for ASSET: Autoregressive Semantic Scene Editing with Transformers at High Resolutions">
+            <img src="images/asset.jpeg" alt="" width="300" height="147" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="http://people.cs.umass.edu/~dliu/papers/ASSET_low_res.pdf">ASSET: Autoregressive Semantic Scene Editing with Transformers at High Resolutions</a></h3>
+          <p class="authors">
+            <a href="https://difanliu.github.io/">Difan Liu</a>, Sandesh Shetty,
+            <a href="http://www.tobiashinz.com/">Tobias Hinz</a>,
+            <a href="https://techmatt.github.io/">Matthew Fisher</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://people.cs.umass.edu/~kalo/">Evangelos Kalogerakis</a>
+          </p>
+          <p class="venue">SIGGRAPH - Journal Track, 2022</p>
+          <div class="resources">
+            <a href="http://people.cs.umass.edu/~dliu/papers/ASSET_low_res.pdf">PDF(low-res)</a>
+            <a href="https://www.dropbox.com/s/he46f2ljsd61tdz/ASSET.pdf?dl=0">PDF(high-res)</a>
+            <a href="https://people.cs.umass.edu/~dliu/projects/ASSET/">Project</a>
+          </div>
+        </article>
 
-              <!--  GigaGAN -->
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/gigagan.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Scaling up GANs for Text-to-Image Synthesis</papertitle>
-                  <br>
-                  <a href="https://mingukkang.github.io/">Minguk Kang</a>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://jaesik.info/">Jaesik Park</a>,
-                  <br>
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli
-                    Shechtman</a>,
-                  <a href="https://research.adobe.com/person/sylvain-paris/">Sylvain Paris</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>
-                  
-                  <br>
-                  <em>CVPR, 2023 (Highlight) </em> <br>
-                  <a href="https://arxiv.org/abs/2303.05511">arXiv</a>
-                  /
-                  <a href="https://mingukkang.github.io/GigaGAN/">Project</a>
-                  <p></p>
-                </td>
-              </tr> 
+        <article class="paper" id="SwapAuto">
+          <a class="figure" href="https://taesung.me/SwappingAutoencoder/" aria-label="Project for Swapping Autoencoder for Deep Image Manipulation">
+            <picture>
+              <source media="(max-width: 740px)" type="image/webp" srcset="images/swapauto-mobile.webp">
+              <img src="images/swapauto.gif" alt="" width="256" height="320" loading="lazy" decoding="async">
+            </picture>
+          </a>
+          <h3><a href="https://arxiv.org/abs/2007.00653">Swapping Autoencoder for Deep Image Manipulation</a></h3>
+          <p class="authors">
+            <strong>Taesung Park</strong>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
+            <a href="http://www.oliverwang.info/">Oliver Wang</a>,
+            <a href="https://research.adobe.com/person/jingwan-lu/">Jingwan Lu</a>,
+            <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+            <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>
+          </p>
+          <p class="venue">NeurIPS, 2020</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2007.00653">arXiv</a>
+            <a href="https://taesung.me/SwappingAutoencoder/">Project</a>
+          </div>
+        </article>
 
+        <article class="paper" id="cut">
+          <a class="figure" href="https://taesung.me/ContrastiveUnpairedTranslation/" aria-label="Project for Contrastive Learning for Unpaired Image-to-Image Translation">
+            <picture>
+              <source media="(max-width: 740px)" type="image/webp" srcset="images/eccv2020_cut-mobile.webp">
+              <img src="images/eccv2020_cut.gif" alt="" width="960" height="480" loading="lazy" decoding="async">
+            </picture>
+          </a>
+          <h3><a href="https://arxiv.org/abs/2007.15651">Contrastive Learning for Unpaired Image-to-Image Translation</a></h3>
+          <p class="authors">
+            <strong>Taesung Park</strong>,
+            <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>,
+            <a href="https://richzhang.github.io/">Richard Zhang</a>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>
+          </p>
+          <p class="venue">ECCV, 2020</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2007.15651">arXiv</a>
+            <a href="https://taesung.me/ContrastiveUnpairedTranslation/">Project</a>
+            <a href="https://github.com/taesungp/contrastive-unpaired-translation">Code</a>
+          </div>
+        </article>
 
-              <!--  Domain Expansion -->
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/domain_expansion.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Domain Expansion of Image Generators</papertitle>
-                  <br>
-                  <a href="https://yotamnitzan.github.io/">Yotam Nitzan</a>,
-                  <a href="http://mgharbi.com/">Michaël Gharbi</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <br>
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
-                  <a href="https://danielcohenor.com/">Daniel Cohen-Or</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli
-                    Shechtman</a>
-                  <br>
-                  <em>CVPR, 2023</em> <br>
-                  <a href="https://arxiv.org/abs/2301.05225">arXiv</a>
-                  /
-                  <a href="https://yotamnitzan.github.io/domain-expansion/">Project</a>
-                  <p></p>
-                </td>
-              </tr> 
+        <article class="paper" id="SPADE">
+          <a class="figure" href="https://nvlabs.github.io/SPADE/" aria-label="Project for Semantic Image Synthesis with Spatially-Adaptive Normalization">
+            <img src="images/spade_thumbnail.jpg" alt="" width="600" height="298" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/abs/1903.07291">Semantic Image Synthesis with Spatially-Adaptive Normalization</a></h3>
+          <p class="authors">
+            <strong>Taesung Park</strong>,
+            <a href="https://mingyuliu.net/">Ming-Yu Liu</a>,
+            <a href="https://tcwang0509.github.io/">Ting-Chun Wang</a>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>
+          </p>
+          <p class="venue">CVPR, 2019. Best Paper Finalist. <a href="https://news.developer.nvidia.com/gaugan-wins-major-awards-at-siggraph-2019s-real-time-live-competition/">SIGGRAPH RTL Best of Show award</a></p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/1903.07291">arXiv</a>
+            <a href="https://nvlabs.github.io/SPADE/">Project</a>
+            <a href="https://github.com/NVlabs/SPADE">Code</a>
+            <a href="https://history.siggraph.org/wp-content/uploads/2022/06/2019-Real-Time-Live-Park_GauGAN.pdf">SIGGRAPH Real-Time Live!</a>
+          </div>
+        </article>
 
-              
-              <!-- BlobGAN -->
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle;text-align:center">
-                  <video muted="" playsinline="" autoplay="" loop="" src="images/blobgan.mp4" width="70%"></video>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>BlobGAN: Spatially Disentangled Scene Representations</papertitle>
-                  <br>
-                  <a href="https://dave.ml">Dave Epstein</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>
-                  <br>
-                  <em>ECCV</em>, 2022 <br>
-                  <a href="https://arxiv.org/abs/2205.02837">arXiv</a>
-                  /
-                  <a href="https://dave.ml/blobgan/">Project</a>
-                  /
-                  <a href="https://www.youtube.com/watch?v=KpUv82VsU5k">Talk</a>
-                  /
-                  <a href="https://dave.ml/blobgan/code">Code</a>
-                  /
-                  <a href="https://dave.ml/blobgan/demo">Demo</a>
-                  <p></p>
-                </td>
-              </tr> 
+        <article class="paper" id="cycada">
+          <a class="figure" href="https://arxiv.org/pdf/1711.03213.pdf" aria-label="Paper for CyCADA: Cycle-Consistent Adversarial Domain Adaptation">
+            <img src="images/cycada.jpg" alt="" width="240" height="146" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/pdf/1711.03213.pdf">CyCADA: Cycle-Consistent Adversarial Domain Adaptation</a></h3>
+          <p class="authors">
+            <a href="https://faculty.cc.gatech.edu/~judy/">Judy Hoffman</a>,
+            <a href="https://scholar.google.com/citations?user=nABXo3sAAAAJ&amp;hl=en">Eric Tzeng</a>,
+            <strong>Taesung Park</strong>,
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
+            <a href="http://web.mit.edu/phillipi/">Phillip Isola</a>,
+            <a href="https://www.bu.edu/cs/profiles/saenko/">Kate Saenko</a>,
+            <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>,
+            <a href="https://people.eecs.berkeley.edu/~trevor/">Trevor Darrell</a>
+          </p>
+          <p class="venue">ICML, 2018</p>
+          <div class="resources">
+            <a href="https://arxiv.org/pdf/1711.03213.pdf">arXiv</a>
+            <a href="https://github.com/jhoffman/cycada_release">Code</a>
+          </div>
+        </article>
 
-              <!-- ASSET -->
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/asset.jpeg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>ASSET: Autoregressive Semantic Scene Editing with Transformers at High Resolutions</papertitle>
-                  <br>
-                  <a href="https://difanliu.github.io/">Difan Liu</a>,
-                  Sandesh Shetty,
-                  <a href="http://www.tobiashinz.com/">Tobias Hinz</a>,
-                  <a href="https://techmatt.github.io/">Matthew Fisher</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <br>
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://people.cs.umass.edu/~kalo/">Evangelos Kalogerakis</a>
-                  <br>
-                  <em>SIGGRAPH - Journal Track</em>, 2022 <br>
-                  <a href="http://people.cs.umass.edu/~dliu/papers/ASSET_low_res.pdf">PDF(low-res)</a>
-                  /
-                  <a href="https://www.dropbox.com/s/he46f2ljsd61tdz/ASSET.pdf?dl=0">PDF(high-res)</a>
-                  /
-                  <a href="https://people.cs.umass.edu/~dliu/projects/ASSET/">Project</a>
-                  <p></p>
-                </td>
-              </tr> 
+        <article class="paper" id="cyclegan">
+          <a class="figure" href="https://junyanz.github.io/CycleGAN/" aria-label="Project for Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks">
+            <img src="images/CycleGAN.jpg" alt="" width="576" height="384" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://arxiv.org/pdf/1703.10593.pdf">Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks</a></h3>
+          <p class="authors">
+            <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu*</a>,
+            <strong>Taesung Park*</strong>,
+            <a href="http://web.mit.edu/phillipi/">Phillip Isola</a>,
+            <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>
+          </p>
+          <p class="venue">ICCV, 2017 (Spotlight, * indicates equal contribution)</p>
+          <div class="resources">
+            <a href="https://arxiv.org/pdf/1703.10593.pdf">arXiv</a>
+            <a href="https://junyanz.github.io/CycleGAN/">Project</a>
+            <a href="https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix">Code</a>
+          </div>
+        </article>
 
-              <!--  Contrastive Feature Loss -->
-              <tr>
-                <td style="padding:5%;width:25%;vertical-align:middle">
-                  <img src='images/contrastive_feature_loss.png' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Contrastive Feature Loss for Image Prediction</papertitle>
-                  <br>
-                  <a href="https://www.alexandonian.com/">Alex Andonian</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://bryanrussell.org/">Bryan Russell</a>,
-                  <a href="http://web.mit.edu/phillipi/">Phillip Isola</a>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>
-                  <br>
-                  <em>ICCVW</em>, 2021 <br>
-                  <a href="https://openaccess.thecvf.com/content/ICCV2021W/AIM/papers/Andonian_Contrastive_Feature_Loss_for_Image_Prediction_ICCVW_2021_paper.pdf">Paper</a>
-                  <p></p>
-                </td>
-              </tr> 
+        <article class="paper" id="humanoid">
+          <a class="figure" href="https://taesungp.github.io/files/humanioc.pdf" aria-label="Paper for Inverse Optimal Control for Humanoid Locomotion">
+            <img src="images/humanioc.png" alt="" width="474" height="218" loading="lazy" decoding="async">
+          </a>
+          <h3><a href="https://taesungp.github.io/files/humanioc.pdf">Inverse Optimal Control for Humanoid Locomotion</a></h3>
+          <p class="authors">
+            <strong>Taesung Park</strong>,
+            <a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a>
+          </p>
+          <p class="venue">RSS Workshop, 2013</p>
+          <div class="resources">
+            <a href="https://taesungp.github.io/files/humanioc.pdf">Paper</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-              <tr id="scenic">
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <a href="https://arxiv.org/abs/2011.14551"><img src="images/scenic.webp" alt="A simulated driving scene with a labeled vehicle" style="width:100%;height:auto" loading="lazy"></a>
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>A Customizable Dynamic Scenario Modeling and Data Generation Platform for Autonomous Driving</papertitle>
-                  <br>
-                  <a href="https://github.com/JayShenoy">Jay Shenoy</a>,
-                  Edward Kim,
-                  Xiangyu Yue,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  Daniel Fremont,
-                  Alberto Sangiovanni-Vincentelli,
-                  <a href="https://people.eecs.berkeley.edu/~sseshia/">Sanjit Seshia</a>
-                  <br>
-                  <em>Preprint, 2020</em> <br>
-                  <a href="https://arxiv.org/abs/2011.14551">arXiv</a> /
-                  <a href="https://github.com/JayShenoy/scenic">Code</a>
-                  <p></p>
-                </td>
-              </tr>
+    <section aria-labelledby="dissertation">
+      <h2 id="dissertation">Dissertation</h2>
+      <article class="paper" id="thesis">
+        <a class="figure" href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2021/EECS-2021-143.html" aria-label="Paper for Machine Learning for Deep Image Synthesis">
+          <img src="images/dissertation.jpg" alt="" width="994" height="508" loading="lazy" decoding="async">
+        </a>
+        <h3><a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2021/EECS-2021-143.html">Machine Learning for Deep Image Synthesis</a></h3>
+        <p class="authors">
+          <strong>Taesung Park</strong>
+        </p>
+        <p class="venue">EECS Department, UC Berkeley, 2021</p>
+        <div class="resources">
+          <a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2021/EECS-2021-143.html">Paper</a>
+        </div>
+      </article>
+    </section>
+  </main>
 
-              <!--  Swapping Autoencoder -->
-              <tr>
-                <td style="padding:5%;width:25%;vertical-align:middle">
-                  <img src='images/swapauto.gif' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <a id="SwapAuto"></a>
-                  <papertitle>Swapping Autoencoder for Deep Image Manipulation</papertitle>
-                  <br>
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
-                  <a href="http://www.oliverwang.info/">Oliver Wang</a>,
-                  <a href="https://research.adobe.com/person/jingwan-lu/">Jingwan Lu</a>,
-                  <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
-                  <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>
-                  <br>
-                  <em>NeurIPS</em>, 2020 <br>
-                  <a href="https://arxiv.org/abs/2007.00653">arXiv</a>
-                  /
-                  <a href="https://taesung.me/SwappingAutoencoder/">Project</a>
-                  <p></p>
-                </td>
-              </tr> 
+  <footer>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <a href="https://jonbarron.info/">webpage template from Jon Barron</a>
+  </footer>
 
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/eccv2020_cut.gif' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Contrastive Learning for Unpaired Image-to-Image Translation</papertitle>
-                  <br>
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>,
-                  <a href="https://richzhang.github.io/">Richard Zhang</a>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>
-                  <br>
-                  <em>ECCV</em>, 2020 <br>
-                  <a href="https://arxiv.org/abs/2007.15651">arXiv</a>
-                  /
-                  <a href="https://taesung.me/ContrastiveUnpairedTranslation/">Project</a>
-                  /
-                  <a href="https://github.com/taesungp/contrastive-unpaired-translation">Code</a>
-                  <p></p>
-                </td>
-              </tr> 
-
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/spade_thumbnail.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <a id="SPADE"></a>
-                  <papertitle>Semantic Image Synthesis with Spatially-Adaptive Normalization</papertitle>
-                  <br>
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://mingyuliu.net/">Ming-Yu Liu</a>,
-                  <a href="https://tcwang0509.github.io/">Ting-Chun Wang</a>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>
-                  <br>
-                  <em>CVPR</em>, 2019. Best Paper Finalist. <a href="https://news.developer.nvidia.com/gaugan-wins-major-awards-at-siggraph-2019s-real-time-live-competition/">SIGGRAPH RTL Best of Show award</a><br>
-                  <a href="https://arxiv.org/abs/1903.07291">arXiv</a>
-                  /
-                  <a href="https://nvlabs.github.io/SPADE/">Project</a>
-                  /
-                  <a href="https://github.com/NVlabs/SPADE">Code</a> /
-                  <a href="https://history.siggraph.org/wp-content/uploads/2022/06/2019-Real-Time-Live-Park_GauGAN.pdf">SIGGRAPH Real-Time Live!</a>
-                  <p></p>
-                </td>
-              </tr> 
-
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/cycada.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>CyCADA: Cycle-Consistent Adversarial Domain Adaptation</papertitle>
-                  <br>
-                  <a href="https://faculty.cc.gatech.edu/~judy/">Judy Hoffman</a>,
-                  <a href="https://scholar.google.com/citations?user=nABXo3sAAAAJ&hl=en">Eric Tzeng</a>,
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu</a>,
-                  <a href="http://web.mit.edu/phillipi/">Phillip Isola</a>,
-                  <a href="https://www.bu.edu/cs/profiles/saenko/">Kate Saenko</a>,
-                  <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>,
-                  <a href="https://people.eecs.berkeley.edu/~trevor/">Trevor Darrell</a>
-                  <br>
-                  <em>ICML</em>, 2018 <br>
-                  <a href="https://arxiv.org/pdf/1711.03213.pdf">arXiv</a>
-                  /
-                  <a href="https://github.com/jhoffman/cycada_release">Code</a>
-                  <p></p>
-                </td>
-              </tr> 
-
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/CycleGAN.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks</papertitle>
-                  <br>
-                  <a href="https://www.cs.cmu.edu/~junyanz/">Jun-Yan Zhu*</a>,
-                  <strong><span style="font-size: 15px">Taesung Park*</span></strong>,
-                  <a href="http://web.mit.edu/phillipi/">Phillip Isola</a>,
-                  <a href="https://people.eecs.berkeley.edu/~efros/">Alexei Efros</a>
-                  <br>
-                  <em>ICCV</em>, 2017 (Spotlight, * indicates equal contribution)<br>
-                  <a href="https://arxiv.org/pdf/1703.10593.pdf">arXiv</a>
-                  /
-                  <a href="https://junyanz.github.io/CycleGAN/">Project</a>
-                  /
-                  <a href="https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix">Code</a>
-                  <p></p>
-                </td>
-              </tr> 
-
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/humanioc.png' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Inverse Optimal Control for Humanoid Locomotion</papertitle>
-                  <br>
-                  <strong><span style="font-size: 15px">Taesung Park</span></strong>,
-                  <a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a>
-                  <br>
-                  <em>RSS Workshop</em>, 2013<br>
-                  <a href="https://taesungp.github.io/files/humanioc.pdf">Paper</a>
-                  <p></p>
-                </td>
-              </tr> 
-        
-
-              
-
-        </tbody></table>
-
-        <br>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:0px;width:100%;vertical-align:middle">
-              <heading>Dissertation</heading>
-            </td>
-          </tr>
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
-
-              <!--  Domain Expansion -->
-              <tr>
-                <td style="padding:2%;width:25%;vertical-align:middle">
-                  <img src='images/dissertation.jpg' width="100%" height="auto">
-                </td>
-                <td style="padding:2%;width:75%;vertical-align:middle">
-                  <papertitle>Machine Learning for Deep Image Synthesis</papertitle>
-                  <br>
-                  <span style="font-size: 15px">Taesung Park</span> <br>
-                  <em>EECS Department, UC Berkeley, 2021</em> <br>
-                  <a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2021/EECS-2021-143.html">Paper</a>
-                </td>
-              </tr> 
-
-          </tbody></table>
-          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-            <tr>
-              <td>
-                <br>
-                <p align="right">
-                  <font size="1">
-                    <a href="https://jonbarron.info/">webpage template from Jon Barron</a>
-                  </font>
-                </p>
-              </td>
-            </tr>
-    </tbody>
-  </table>
-				
-
-      </td>
-    </tr>
-  </table>
+  <script>
+    // Keep the silent demo still offscreen or when reduced motion is enabled.
+    const clip = document.querySelector('.figure video');
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    if (clip && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting && !motion.matches) clip.play().catch(() => {});
+        else clip.pause();
+      });
+      observer.observe(clip);
+      motion.addEventListener('change', () => {
+        observer.unobserve(clip);
+        observer.observe(clip);
+      });
+    }
+  </script>
 </body>
-
 </html>
